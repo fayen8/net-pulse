@@ -1,0 +1,10 @@
+{
+  "name": "NetPulse",
+  "short_name": "NetPulse",
+  "description": "台股與美股定期定額持股追蹤",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F9FC",
+  "theme_color": "#F7F9FC",
+  "lang": "zh-Hant"
+}
